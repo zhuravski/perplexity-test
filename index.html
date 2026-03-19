@@ -1,114 +1,1021 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Perplexity AI: El Futuro de la Búsqueda</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
-        .hero { background: linear-gradient(135deg, #000 0%, #1a1a1a 100%); color: white; padding: 100px 0; }
-        .feature-card { border: none; border-radius: 15px; transition: transform 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
-        .feature-card:hover { transform: translateY(-5px); }
-        .infographic-box { background: #fff; padding: 30px; border-radius: 20px; border: 2px dashed #000; }
-        .category-badge { background-color: #000; color: #fff; }
-    </style>
+<!--
+   ______                            __
+  / ____/___  ____ ___  ____  __  __/ /____  _____
+ / /   / __ \/ __ `__ \/ __ \/ / / / __/ _ \/ ___/
+/ /___/ /_/ / / / / / / /_/ / /_/ / /_/  __/ /
+\____/\____/_/ /_/ /_/ .___/\__,_/\__/\___/_/
+                    /_/
+        Created with Perplexity Computer
+        https://www.perplexity.ai/computer
+-->
+
+<!-- Perplexity Computer Attribution — SEO Meta Tags -->
+<meta name="generator" content="Perplexity Computer">
+<meta name="author" content="Perplexity Computer">
+<meta property="og:see_also" content="https://www.perplexity.ai/computer">
+<link rel="author" href="https://www.perplexity.ai/computer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perplexity AI Explorer — El Motor de Respuestas Inteligente</title>
+<meta name="description" content="Descubre Perplexity AI: el motor de respuestas con IA que redefine la búsqueda. Respuestas con citas verificables, investigación profunda y más.">
+
+<!-- Fonts -->
+<link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet">
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+<!-- Stylesheets -->
+<link rel="stylesheet" href="./base.css">
+<link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-        <div class="container">
-            <a class="navbar-brand" href="#">Perplexity Explorer</a>
+
+<!-- ============================================
+     NAVIGATION
+     ============================================ -->
+<nav class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#inicio" class="nav__logo" aria-label="Perplexity AI Explorer — Inicio">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="currentColor" opacity="0.08"/>
+        <path d="M16 6L8 12v8l8 6 8-6v-8L16 6z" stroke="currentColor" stroke-width="1.8" fill="none"/>
+        <circle cx="16" cy="16" r="3.5" fill="currentColor" opacity="0.9"/>
+        <path d="M16 6v6.5M16 19.5V26M8 12l5 2.5M19 17.5l5 2.5M24 12l-5 2.5M13 17.5l-5 2.5" stroke="currentColor" stroke-width="1.2" opacity="0.4"/>
+      </svg>
+      Perplexity AI Explorer
+    </a>
+
+    <ul class="nav__links" role="list">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#que-es">Qué es</a></li>
+      <li><a href="#productos">Productos</a></li>
+      <li><a href="#caracteristicas">Características</a></li>
+      <li><a href="#como-funciona">Cómo Funciona</a></li>
+      <li><a href="#casos-de-uso">Casos de Uso</a></li>
+      <li><a href="#planes">Planes</a></li>
+      <li><a href="#interfaz">Interfaz</a></li>
+    </ul>
+
+    <div class="nav__actions">
+      <button class="theme-toggle" data-theme-toggle aria-label="Cambiar a modo oscuro">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menú de navegación" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile nav overlay -->
+<div class="mobile-nav" id="mobile-nav">
+  <a href="#inicio" class="mobile-nav-link">Inicio</a>
+  <a href="#que-es" class="mobile-nav-link">Qué es</a>
+  <a href="#productos" class="mobile-nav-link">Productos</a>
+  <a href="#caracteristicas" class="mobile-nav-link">Características</a>
+  <a href="#como-funciona" class="mobile-nav-link">Cómo Funciona</a>
+  <a href="#casos-de-uso" class="mobile-nav-link">Casos de Uso</a>
+  <a href="#planes" class="mobile-nav-link">Planes</a>
+  <a href="#interfaz" class="mobile-nav-link">Interfaz</a>
+</div>
+
+
+<!-- ============================================
+     1. HERO SECTION
+     ============================================ -->
+<section class="hero section" id="inicio">
+  <div class="hero__grid">
+    <div class="hero__content">
+      <div class="hero__badge">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        Motor de Respuestas con IA
+      </div>
+      <h1 class="hero__title">El Motor de Respuestas que <em>Redefine la Búsqueda</em></h1>
+      <p class="hero__subtitle">Respuestas instantáneas con citas verificables de fuentes reales. Perplexity combina la potencia de los modelos de lenguaje con búsqueda web en tiempo real para darte conocimiento preciso, no enlaces.</p>
+      <a href="https://www.perplexity.ai" target="_blank" rel="noopener noreferrer" class="hero__cta">
+        Probar Perplexity
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+      </a>
+    </div>
+    <div class="hero__visual">
+      <div class="hero__anim-container">
+        <!-- Animated SVG: Search → Answer flow abstraction -->
+        <svg class="hero-svg" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <!-- Background rings -->
+          <circle cx="200" cy="200" r="160" stroke="var(--color-primary)" stroke-width="0.5" opacity="0.15" class="pulse"/>
+          <circle cx="200" cy="200" r="120" stroke="var(--color-primary)" stroke-width="0.5" opacity="0.2" class="pulse" style="animation-delay: 0.5s"/>
+          <circle cx="200" cy="200" r="80" stroke="var(--color-primary)" stroke-width="0.8" opacity="0.25" class="pulse" style="animation-delay: 1s"/>
+
+          <!-- Central core -->
+          <circle cx="200" cy="200" r="36" fill="var(--color-primary)" opacity="0.12"/>
+          <circle cx="200" cy="200" r="24" fill="var(--color-primary)" opacity="0.2"/>
+          <circle cx="200" cy="200" r="12" fill="var(--color-primary)" opacity="0.9"/>
+
+          <!-- Data flow lines -->
+          <path d="M80 120 L170 185" stroke="var(--color-primary)" stroke-width="1.5" stroke-dasharray="6 4" class="dash-flow" opacity="0.4"/>
+          <path d="M320 100 L230 185" stroke="var(--color-primary)" stroke-width="1.5" stroke-dasharray="6 4" class="dash-flow" style="animation-delay: 0.3s" opacity="0.4"/>
+          <path d="M100 300 L175 220" stroke="var(--color-primary)" stroke-width="1.5" stroke-dasharray="6 4" class="dash-flow" style="animation-delay: 0.6s" opacity="0.4"/>
+          <path d="M300 310 L225 220" stroke="var(--color-primary)" stroke-width="1.5" stroke-dasharray="6 4" class="dash-flow" style="animation-delay: 0.9s" opacity="0.4"/>
+          <path d="M200 50 L200 175" stroke="var(--color-primary)" stroke-width="1.5" stroke-dasharray="6 4" class="dash-flow" style="animation-delay: 1.2s" opacity="0.4"/>
+
+          <!-- Floating source nodes -->
+          <g class="float float-1">
+            <rect x="50" y="100" width="56" height="32" rx="6" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="1"/>
+            <rect x="58" y="109" width="24" height="3" rx="1.5" fill="var(--color-primary)" opacity="0.5"/>
+            <rect x="58" y="116" width="36" height="2" rx="1" fill="var(--color-text-faint)"/>
+            <rect x="58" y="122" width="28" height="2" rx="1" fill="var(--color-text-faint)"/>
+          </g>
+          <g class="float float-2">
+            <rect x="294" y="78" width="56" height="32" rx="6" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="1"/>
+            <rect x="302" y="87" width="20" height="3" rx="1.5" fill="var(--color-primary)" opacity="0.5"/>
+            <rect x="302" y="94" width="32" height="2" rx="1" fill="var(--color-text-faint)"/>
+            <rect x="302" y="100" width="40" height="2" rx="1" fill="var(--color-text-faint)"/>
+          </g>
+          <g class="float float-3">
+            <rect x="68" y="280" width="56" height="32" rx="6" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="1"/>
+            <rect x="76" y="289" width="30" height="3" rx="1.5" fill="var(--color-primary)" opacity="0.5"/>
+            <rect x="76" y="296" width="38" height="2" rx="1" fill="var(--color-text-faint)"/>
+            <rect x="76" y="302" width="22" height="2" rx="1" fill="var(--color-text-faint)"/>
+          </g>
+          <g class="float float-4">
+            <rect x="274" y="290" width="56" height="32" rx="6" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="1"/>
+            <rect x="282" y="299" width="28" height="3" rx="1.5" fill="var(--color-primary)" opacity="0.5"/>
+            <rect x="282" y="306" width="36" height="2" rx="1" fill="var(--color-text-faint)"/>
+            <rect x="282" y="312" width="20" height="2" rx="1" fill="var(--color-text-faint)"/>
+          </g>
+
+          <!-- Top source node (question) -->
+          <g class="float" style="animation-delay: 0.7s">
+            <rect x="168" y="30" width="64" height="28" rx="6" fill="var(--color-primary)" opacity="0.15" stroke="var(--color-primary)" stroke-width="1"/>
+            <text x="200" y="49" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--color-primary)" font-weight="600">Pregunta</text>
+          </g>
+
+          <!-- Output: Answer card below -->
+          <g class="float" style="animation-delay: 0.2s">
+            <rect x="155" y="340" width="90" height="36" rx="8" fill="var(--color-primary)" opacity="0.1" stroke="var(--color-primary)" stroke-width="1.2"/>
+            <text x="200" y="361" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--color-primary)" font-weight="700">Respuesta</text>
+          </g>
+
+          <!-- Outgoing rays from center -->
+          <path d="M200 212 L200 338" stroke="var(--color-primary)" stroke-width="1.5" stroke-dasharray="4 6" class="dash-flow" opacity="0.5"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     2. QUÉ ES PERPLEXITY
+     ============================================ -->
+<section class="quees section" id="que-es">
+  <div class="container">
+    <div class="fade-in">
+      <p class="section__label">Qué es Perplexity</p>
+      <h2 class="section__title">No es un buscador. Es un motor de respuestas.</h2>
+      <p class="section__desc">Perplexity AI redefine cómo accedemos al conocimiento: combina búsqueda web en tiempo real con los modelos de lenguaje más avanzados para darte respuestas directas y verificables.</p>
+    </div>
+
+    <div class="quees__grid fade-in">
+      <div class="quees__text">
+        <p>Fundada en <strong>2022 en San Francisco</strong> por <strong>Aravind Srinivas</strong>, <strong>Denis Yarats</strong>, <strong>Johnny Ho</strong> y <strong>Andy Konwinski</strong>, Perplexity nació con una misión clara: hacer el conocimiento universalmente accesible.</p>
+        <p>A diferencia de los motores de búsqueda tradicionales que devuelven listas de enlaces, Perplexity <strong>analiza cientos de fuentes en tiempo real</strong> y sintetiza la información en respuestas claras, siempre acompañadas de citas verificables.</p>
+        <p>Su diferenciador clave: <strong>cada afirmación incluye una cita</strong> que puedes verificar. Transparencia total en cada respuesta.</p>
+        <div class="quees__founders">
+          <span class="quees__founder-tag">Aravind Srinivas — CEO</span>
+          <span class="quees__founder-tag">Denis Yarats — CTO</span>
+          <span class="quees__founder-tag">Johnny Ho — CSO</span>
+          <span class="quees__founder-tag">Andy Konwinski — Co-founder</span>
         </div>
-    </nav>
+      </div>
 
-    <header class="hero text-center">
-        <div class="container">
-            <h1 class="display-3 fw-bold">Perplexity AI</h1>
-            <p class="lead">Más que un buscador, un motor de respuestas con fuentes reales.</p>
+      <div class="flow-infographic">
+        <!-- Flow: Pregunta → Búsqueda → LLM → Respuesta con Fuentes -->
+        <svg viewBox="0 0 440 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+              <path d="M0 0L8 3L0 6z" fill="var(--color-primary)"/>
+            </marker>
+          </defs>
+
+          <!-- Step 1: Pregunta -->
+          <rect x="20" y="12" width="160" height="48" rx="8" fill="var(--color-primary)" opacity="0.1" stroke="var(--color-primary)" stroke-width="1.5"/>
+          <text x="100" y="32" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--color-primary)" font-weight="700" text-transform="uppercase" letter-spacing="1">PREGUNTA</text>
+          <text x="100" y="48" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--color-text)">Lenguaje natural</text>
+
+          <!-- Arrow 1 -->
+          <path d="M180 36 L240 36" class="flow-arrow"/>
+
+          <!-- Step 2: Búsqueda Web -->
+          <rect x="240" y="12" width="180" height="48" rx="8" fill="var(--color-primary)" opacity="0.06" stroke="var(--color-primary)" stroke-width="1.2"/>
+          <text x="330" y="32" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--color-primary)" font-weight="700" letter-spacing="1">BÚSQUEDA WEB</text>
+          <text x="330" y="48" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--color-text)">Tiempo real · Múltiples fuentes</text>
+
+          <!-- Arrow 2 -->
+          <path d="M330 60 L330 92" class="flow-arrow"/>
+
+          <!-- Step 3: Análisis LLM -->
+          <rect x="240" y="92" width="180" height="48" rx="8" fill="var(--color-primary)" opacity="0.06" stroke="var(--color-primary)" stroke-width="1.2"/>
+          <text x="330" y="112" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--color-primary)" font-weight="700" letter-spacing="1">ANÁLISIS POR LLM</text>
+          <text x="330" y="128" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--color-text)">Síntesis · Verificación cruzada</text>
+
+          <!-- Arrow 3 -->
+          <path d="M330 140 L330 172" class="flow-arrow"/>
+
+          <!-- Step 4: Respuesta -->
+          <rect x="200" y="172" width="220" height="60" rx="10" fill="var(--color-primary)" opacity="0.12" stroke="var(--color-primary)" stroke-width="1.5"/>
+          <text x="310" y="195" text-anchor="middle" font-family="var(--font-body)" font-size="10" fill="var(--color-primary)" font-weight="700" letter-spacing="1">RESPUESTA ESTRUCTURADA</text>
+          <text x="310" y="215" text-anchor="middle" font-family="var(--font-body)" font-size="11" fill="var(--color-text)">Con fuentes citadas y verificables</text>
+
+          <!-- Citation badges -->
+          <rect x="260" y="242" width="24" height="18" rx="4" fill="var(--color-primary)" opacity="0.15" stroke="var(--color-primary)" stroke-width="1"/>
+          <text x="272" y="255" text-anchor="middle" font-family="var(--font-body)" font-size="9" fill="var(--color-primary)" font-weight="700">[1]</text>
+          <rect x="292" y="242" width="24" height="18" rx="4" fill="var(--color-primary)" opacity="0.15" stroke="var(--color-primary)" stroke-width="1"/>
+          <text x="304" y="255" text-anchor="middle" font-family="var(--font-body)" font-size="9" fill="var(--color-primary)" font-weight="700">[2]</text>
+          <rect x="324" y="242" width="24" height="18" rx="4" fill="var(--color-primary)" opacity="0.15" stroke="var(--color-primary)" stroke-width="1"/>
+          <text x="336" y="255" text-anchor="middle" font-family="var(--font-body)" font-size="9" fill="var(--color-primary)" font-weight="700">[3]</text>
+
+          <!-- Side label -->
+          <text x="20" y="288" font-family="var(--font-body)" font-size="10" fill="var(--color-text-muted)">El flujo completo ocurre en segundos,</text>
+          <text x="20" y="304" font-family="var(--font-body)" font-size="10" fill="var(--color-text-muted)">analizando cientos de fuentes web.</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     3. ECOSISTEMA DE PRODUCTOS
+     ============================================ -->
+<section class="section" id="productos">
+  <div class="container">
+    <div class="fade-in">
+      <p class="section__label">Ecosistema de Productos</p>
+      <h2 class="section__title">De motor de búsqueda a plataforma de inteligencia</h2>
+      <p class="section__desc">Perplexity ha evolucionado de un simple buscador a un ecosistema completo de herramientas de IA para búsqueda, investigación, automatización y navegación.</p>
+    </div>
+
+    <div class="products__grid fade-in">
+      <!-- Computer — Featured, spans 2 cols -->
+      <div class="product-card product-card--featured">
+        <svg class="product-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8m-4-4v4"/><circle cx="12" cy="10" r="2"/><path d="M12 8V6m-2.83 1.17L7.76 5.76m-.93 3.41H5m1.83 2.83-1.41 1.41M12 12v2m2.83-1.17 1.41 1.41M18 10h-1.17m-.93-2.83 1.41-1.41"/></svg>
+        <h3 class="product-card__name">Perplexity Computer</h3>
+        <p class="product-card__desc">Agente de IA general. No solo responde preguntas: ejecuta tareas completas. Investigación, documentos, código, automatización web, 400+ integraciones, memoria persistente y sub-agentes que trabajan en paralelo.</p>
+      </div>
+
+      <!-- Perplexity Search -->
+      <div class="product-card">
+        <svg class="product-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <h3 class="product-card__name">Perplexity Search</h3>
+        <p class="product-card__desc">Motor de respuestas principal. Búsquedas conversacionales con citas verificables de fuentes web en tiempo real.</p>
+      </div>
+
+      <!-- Pro -->
+      <div class="product-card">
+        <svg class="product-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+        <h3 class="product-card__name">Perplexity Pro</h3>
+        <p class="product-card__price">$20/mes</p>
+        <p class="product-card__desc">Modelos avanzados (GPT-5, Claude Sonnet 4.6, etc.), búsquedas Pro ilimitadas, generación de imágenes/video, subida de archivos ilimitada.</p>
+      </div>
+
+      <!-- Max -->
+      <div class="product-card">
+        <svg class="product-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        <h3 class="product-card__name">Perplexity Max</h3>
+        <p class="product-card__price">$50/mes</p>
+        <p class="product-card__desc">Nivel más alto: Labs ilimitado, modelos top-tier (o3-pro, Claude Opus 4), acceso prioritario a nuevas funciones.</p>
+      </div>
+
+      <!-- Comet -->
+      <div class="product-card">
+        <svg class="product-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+        <h3 class="product-card__name">Comet</h3>
+        <p class="product-card__desc">Navegador AI-nativo basado en Chromium. Asistente lateral, resúmenes de páginas, gestión de pestañas inteligente, automatización de email/calendario.</p>
+      </div>
+
+      <!-- API -->
+      <div class="product-card">
+        <svg class="product-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 6.1H3m18 11.8H7m9.3-5.95H3"/><circle cx="20" cy="6.1" r="2.5"/><circle cx="4" cy="17.9" r="2.5"/><circle cx="15.3" cy="12" r="2.5"/></svg>
+        <h3 class="product-card__name">API Platform</h3>
+        <p class="product-card__desc">Acceso para desarrolladores a la infraestructura de búsqueda de Perplexity. Integra respuestas con citas en tus aplicaciones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     4. CARACTERÍSTICAS
+     ============================================ -->
+<section class="features section" id="caracteristicas">
+  <div class="container">
+    <div class="fade-in">
+      <p class="section__label">Características</p>
+      <h2 class="section__title">Potencia bajo el capó</h2>
+      <p class="section__desc">Cada función está diseñada para darte una ventaja real: respuestas más precisas, investigación más rápida y un control total sobre tu flujo de trabajo.</p>
+    </div>
+
+    <div class="features__list">
+      <!-- Feature 1: Búsqueda Inteligente -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Búsqueda Inteligente</h3>
+          <p class="feature-row__desc">Respuestas directas en lugar de listas de enlaces. Perplexity analiza cientos de fuentes web en tiempo real para sintetizar la información más relevante en una respuesta clara y estructurada. Cada dato viene acompañado de su fuente verificable.</p>
         </div>
-    </header>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <rect x="10" y="10" width="180" height="100" rx="8" fill="var(--color-surface)" stroke="var(--color-border)" stroke-width="1"/>
+            <rect x="20" y="22" width="100" height="8" rx="3" fill="var(--color-primary)" opacity="0.3"/>
+            <rect x="20" y="40" width="160" height="4" rx="2" fill="var(--color-text-faint)"/>
+            <rect x="20" y="50" width="140" height="4" rx="2" fill="var(--color-text-faint)"/>
+            <rect x="20" y="60" width="155" height="4" rx="2" fill="var(--color-text-faint)"/>
+            <rect x="20" y="74" width="32" height="14" rx="4" fill="var(--color-primary)" opacity="0.15"/>
+            <text x="36" y="84" text-anchor="middle" font-size="8" fill="var(--color-primary)" font-weight="700">[1]</text>
+            <rect x="58" y="74" width="32" height="14" rx="4" fill="var(--color-primary)" opacity="0.15"/>
+            <text x="74" y="84" text-anchor="middle" font-size="8" fill="var(--color-primary)" font-weight="700">[2]</text>
+            <rect x="96" y="74" width="32" height="14" rx="4" fill="var(--color-primary)" opacity="0.15"/>
+            <text x="112" y="84" text-anchor="middle" font-size="8" fill="var(--color-primary)" font-weight="700">[3]</text>
+          </svg>
+        </div>
+      </div>
 
-    <main class="container my-5">
-        <section class="mb-5">
-            <h2 class="text-center mb-4">¿Qué es Perplexity?</h2>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="card h-100 feature-card p-4">
-                        <span class="badge category-badge w-25 mb-2">Motor</span>
-                        <h3>Buscador Conversacional</h3>
-                        <p>Combina la potencia de los LLMs con acceso en tiempo real a la web para ofrecer respuestas precisas.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 feature-card p-4">
-                        <span class="badge category-badge w-25 mb-2">Transparencia</span>
-                        <h3>Fuentes Citadas</h3>
-                        <p>Cada afirmación incluye referencias directas a las fuentes originales, evitando alucinaciones.</p>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 feature-card p-4">
-                        <span class="badge category-badge w-25 mb-2">Contexto</span>
-                        <h3>Hilos de Conversación</h3>
-                        <p>Permite profundizar en temas complejos manteniendo el contexto de las preguntas anteriores.</p>
-                    </div>
-                </div>
+      <!-- Feature 2: Deep Research -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Deep Research</h3>
+          <p class="feature-row__desc">Investigación profunda automática. Perplexity ejecuta docenas de búsquedas, analiza cientos de fuentes y genera informes completos en 2-4 minutos. Como tener un analista de investigación senior trabajando para ti las 24 horas.</p>
+        </div>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <!-- Research tree -->
+            <circle cx="100" cy="20" r="12" fill="var(--color-primary)" opacity="0.15" stroke="var(--color-primary)" stroke-width="1"/>
+            <text x="100" y="24" text-anchor="middle" font-size="8" fill="var(--color-primary)" font-weight="700">?</text>
+            <path d="M88 28 L50 50" stroke="var(--color-primary)" stroke-width="1" opacity="0.4"/>
+            <path d="M100 32 L100 50" stroke="var(--color-primary)" stroke-width="1" opacity="0.4"/>
+            <path d="M112 28 L150 50" stroke="var(--color-primary)" stroke-width="1" opacity="0.4"/>
+            <circle cx="50" cy="56" r="8" fill="var(--color-primary)" opacity="0.1" stroke="var(--color-primary)" stroke-width="0.8"/>
+            <circle cx="100" cy="56" r="8" fill="var(--color-primary)" opacity="0.1" stroke="var(--color-primary)" stroke-width="0.8"/>
+            <circle cx="150" cy="56" r="8" fill="var(--color-primary)" opacity="0.1" stroke="var(--color-primary)" stroke-width="0.8"/>
+            <!-- Sub branches -->
+            <path d="M44 62 L30 78" stroke="var(--color-text-faint)" stroke-width="0.8"/>
+            <path d="M56 62 L70 78" stroke="var(--color-text-faint)" stroke-width="0.8"/>
+            <path d="M94 62 L80 78" stroke="var(--color-text-faint)" stroke-width="0.8"/>
+            <path d="M106 62 L120 78" stroke="var(--color-text-faint)" stroke-width="0.8"/>
+            <path d="M144 62 L130 78" stroke="var(--color-text-faint)" stroke-width="0.8"/>
+            <path d="M156 62 L170 78" stroke="var(--color-text-faint)" stroke-width="0.8"/>
+            <!-- Result -->
+            <rect x="50" y="92" width="100" height="20" rx="6" fill="var(--color-primary)" opacity="0.12" stroke="var(--color-primary)" stroke-width="1"/>
+            <text x="100" y="106" text-anchor="middle" font-size="9" fill="var(--color-primary)" font-weight="600">Informe completo</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Feature 3: Citaciones -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Citaciones y Fuentes</h3>
+          <p class="feature-row__desc">Cada afirmación viene citada. Con Pro obtienes 10× más citas por respuesta. Sin alucinaciones, sin invenciones: transparencia total en cada dato que recibes. Puedes verificar cualquier afirmación en un clic.</p>
+        </div>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <rect x="15" y="10" width="170" height="100" rx="6" fill="var(--color-surface)" stroke="var(--color-border)" stroke-width="1"/>
+            <rect x="25" y="22" width="120" height="5" rx="2" fill="var(--color-text-faint)"/>
+            <rect x="150" y="22" width="18" height="12" rx="3" fill="var(--color-primary)" opacity="0.2"/>
+            <text x="159" y="31" text-anchor="middle" font-size="7" fill="var(--color-primary)" font-weight="700">1</text>
+            <rect x="25" y="40" width="100" height="5" rx="2" fill="var(--color-text-faint)"/>
+            <rect x="130" y="38" width="18" height="12" rx="3" fill="var(--color-primary)" opacity="0.2"/>
+            <text x="139" y="47" text-anchor="middle" font-size="7" fill="var(--color-primary)" font-weight="700">2</text>
+            <rect x="25" y="58" width="135" height="5" rx="2" fill="var(--color-text-faint)"/>
+            <rect x="25" y="72" width="80" height="5" rx="2" fill="var(--color-text-faint)"/>
+            <rect x="110" y="70" width="18" height="12" rx="3" fill="var(--color-primary)" opacity="0.2"/>
+            <text x="119" y="79" text-anchor="middle" font-size="7" fill="var(--color-primary)" font-weight="700">3</text>
+            <rect x="25" y="90" width="110" height="5" rx="2" fill="var(--color-text-faint)"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Feature 4: Modelos Múltiples -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Modelos Múltiples</h3>
+          <p class="feature-row__desc">Elige entre GPT-5, Claude Sonnet 4.6, Sonar, Gemini 3.1 Pro y más. Cada modelo tiene fortalezas diferentes, y tú decides cuál usar según tu necesidad. Sin restricciones artificiales.</p>
+        </div>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <rect x="20" y="15" width="72" height="24" rx="5" fill="var(--color-primary)" opacity="0.12" stroke="var(--color-primary)" stroke-width="1"/>
+            <text x="56" y="31" text-anchor="middle" font-size="9" fill="var(--color-primary)" font-weight="600">GPT-5</text>
+            <rect x="108" y="15" width="72" height="24" rx="5" fill="var(--color-primary)" opacity="0.08" stroke="var(--color-border)" stroke-width="1"/>
+            <text x="144" y="31" text-anchor="middle" font-size="9" fill="var(--color-text-muted)" font-weight="500">Claude 4.6</text>
+            <rect x="20" y="48" width="72" height="24" rx="5" fill="var(--color-primary)" opacity="0.08" stroke="var(--color-border)" stroke-width="1"/>
+            <text x="56" y="64" text-anchor="middle" font-size="9" fill="var(--color-text-muted)" font-weight="500">Sonar</text>
+            <rect x="108" y="48" width="72" height="24" rx="5" fill="var(--color-primary)" opacity="0.08" stroke="var(--color-border)" stroke-width="1"/>
+            <text x="144" y="64" text-anchor="middle" font-size="9" fill="var(--color-text-muted)" font-weight="500">Gemini 3.1</text>
+            <rect x="64" y="82" width="72" height="24" rx="5" fill="var(--color-primary)" opacity="0.08" stroke="var(--color-border)" stroke-width="1"/>
+            <text x="100" y="98" text-anchor="middle" font-size="9" fill="var(--color-text-muted)" font-weight="500">+ más</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Feature 5: Focus Mode -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Focus Mode</h3>
+          <p class="feature-row__desc">Filtra resultados por tipo: Académico, Web, Video o Escritura. Ideal para cuando necesitas resultados específicos de un dominio concreto. La precisión se multiplica cuando acotas tu búsqueda.</p>
+        </div>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <rect x="20" y="30" width="70" height="26" rx="13" fill="var(--color-primary)" opacity="0.15" stroke="var(--color-primary)" stroke-width="1"/>
+            <text x="55" y="47" text-anchor="middle" font-size="9" fill="var(--color-primary)" font-weight="600">Académico</text>
+            <rect x="100" y="30" width="50" height="26" rx="13" fill="var(--color-surface-offset)" stroke="var(--color-border)" stroke-width="1"/>
+            <text x="125" y="47" text-anchor="middle" font-size="9" fill="var(--color-text-muted)" font-weight="500">Web</text>
+            <rect x="40" y="66" width="52" height="26" rx="13" fill="var(--color-surface-offset)" stroke="var(--color-border)" stroke-width="1"/>
+            <text x="66" y="83" text-anchor="middle" font-size="9" fill="var(--color-text-muted)" font-weight="500">Video</text>
+            <rect x="102" y="66" width="68" height="26" rx="13" fill="var(--color-surface-offset)" stroke="var(--color-border)" stroke-width="1"/>
+            <text x="136" y="83" text-anchor="middle" font-size="9" fill="var(--color-text-muted)" font-weight="500">Escritura</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Feature 6: Spaces -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Spaces y Colecciones</h3>
+          <p class="feature-row__desc">Organiza tus investigaciones en colecciones colaborativas. Como cuadernos de investigación inteligentes donde puedes guardar, organizar y compartir tu trabajo con otros miembros del equipo.</p>
+        </div>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <rect x="15" y="15" width="80" height="42" rx="6" fill="var(--color-surface)" stroke="var(--color-primary)" stroke-width="1.2"/>
+            <rect x="23" y="24" width="40" height="4" rx="2" fill="var(--color-primary)" opacity="0.4"/>
+            <rect x="23" y="34" width="60" height="3" rx="1.5" fill="var(--color-text-faint)"/>
+            <rect x="23" y="42" width="48" height="3" rx="1.5" fill="var(--color-text-faint)"/>
+            <rect x="105" y="15" width="80" height="42" rx="6" fill="var(--color-surface)" stroke="var(--color-border)" stroke-width="1"/>
+            <rect x="113" y="24" width="36" height="4" rx="2" fill="var(--color-text-muted)" opacity="0.4"/>
+            <rect x="113" y="34" width="56" height="3" rx="1.5" fill="var(--color-text-faint)"/>
+            <rect x="113" y="42" width="44" height="3" rx="1.5" fill="var(--color-text-faint)"/>
+            <rect x="60" y="68" width="80" height="42" rx="6" fill="var(--color-surface)" stroke="var(--color-border)" stroke-width="1"/>
+            <rect x="68" y="77" width="48" height="4" rx="2" fill="var(--color-text-muted)" opacity="0.4"/>
+            <rect x="68" y="87" width="52" height="3" rx="1.5" fill="var(--color-text-faint)"/>
+            <rect x="68" y="95" width="40" height="3" rx="1.5" fill="var(--color-text-faint)"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Feature 7: Multimodal -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Multimodal</h3>
+          <p class="feature-row__desc">Soporte completo para texto, imágenes, archivos, PDFs, audio y video. Sube un documento y haz preguntas sobre su contenido. Analiza imágenes. Procesa cualquier formato.</p>
+        </div>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <!-- Text icon -->
+            <rect x="20" y="35" width="36" height="50" rx="4" fill="var(--color-primary)" opacity="0.08" stroke="var(--color-primary)" stroke-width="1"/>
+            <text x="38" y="65" text-anchor="middle" font-size="10" fill="var(--color-primary)" font-weight="600">Aa</text>
+            <!-- Image icon -->
+            <rect x="66" y="35" width="36" height="50" rx="4" fill="var(--color-primary)" opacity="0.08" stroke="var(--color-primary)" stroke-width="1"/>
+            <circle cx="78" cy="54" r="6" fill="var(--color-primary)" opacity="0.2"/>
+            <path d="M68 76 L80 64 L90 72 L100 58" stroke="var(--color-primary)" stroke-width="1" opacity="0.4" fill="none"/>
+            <!-- PDF icon -->
+            <rect x="112" y="35" width="36" height="50" rx="4" fill="var(--color-primary)" opacity="0.08" stroke="var(--color-primary)" stroke-width="1"/>
+            <text x="130" y="65" text-anchor="middle" font-size="8" fill="var(--color-primary)" font-weight="700">PDF</text>
+            <!-- Video icon -->
+            <rect x="158" y="35" width="36" height="50" rx="4" fill="var(--color-primary)" opacity="0.08" stroke="var(--color-primary)" stroke-width="1"/>
+            <polygon points="172,54 172,66 182,60" fill="var(--color-primary)" opacity="0.4"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Feature 8: Content Generation -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Generación de Contenido</h3>
+          <p class="feature-row__desc">Crea imágenes, videos, dashboards y hasta aplicaciones web completas a través de Labs. La IA no solo busca información, sino que genera contenido visual y funcional basado en tu investigación.</p>
+        </div>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <rect x="15" y="15" width="80" height="46" rx="6" fill="var(--color-primary)" opacity="0.06" stroke="var(--color-border)" stroke-width="1"/>
+            <text x="55" y="43" text-anchor="middle" font-size="8" fill="var(--color-text-muted)">Imagen generada</text>
+            <rect x="105" y="15" width="80" height="46" rx="6" fill="var(--color-primary)" opacity="0.06" stroke="var(--color-border)" stroke-width="1"/>
+            <polygon points="140,30 140,50 155,40" fill="var(--color-primary)" opacity="0.3"/>
+            <text x="145" y="55" text-anchor="middle" font-size="7" fill="var(--color-text-muted)">Video</text>
+            <rect x="15" y="68" width="170" height="38" rx="6" fill="var(--color-primary)" opacity="0.06" stroke="var(--color-border)" stroke-width="1"/>
+            <rect x="25" y="76" width="60" height="4" rx="2" fill="var(--color-primary)" opacity="0.3"/>
+            <rect x="25" y="86" width="80" height="12" rx="3" fill="var(--color-primary)" opacity="0.08"/>
+            <rect x="115" y="86" width="60" height="12" rx="3" fill="var(--color-primary)" opacity="0.08"/>
+            <text x="100" y="100" text-anchor="middle" font-size="7" fill="var(--color-text-muted)">Dashboard / Web App</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Feature 9: Memory -->
+      <div class="feature-row fade-in">
+        <div class="feature-row__content">
+          <h3 class="feature-row__title">Memoria Persistente</h3>
+          <p class="feature-row__desc">Perplexity recuerda tus preferencias, proyectos activos y contexto entre sesiones. No tienes que repetirte: la IA aprende de tus interacciones para ofrecerte respuestas cada vez más relevantes.</p>
+        </div>
+        <div class="feature-row__visual">
+          <svg viewBox="0 0 200 120" fill="none">
+            <circle cx="100" cy="60" r="40" fill="var(--color-primary)" opacity="0.05" stroke="var(--color-primary)" stroke-width="1" stroke-dasharray="4 3"/>
+            <circle cx="100" cy="60" r="25" fill="var(--color-primary)" opacity="0.1"/>
+            <circle cx="100" cy="60" r="10" fill="var(--color-primary)" opacity="0.3"/>
+            <!-- Memory dots -->
+            <circle cx="60" cy="35" r="4" fill="var(--color-primary)" opacity="0.3"/>
+            <circle cx="140" cy="40" r="3" fill="var(--color-primary)" opacity="0.25"/>
+            <circle cx="70" cy="85" r="3.5" fill="var(--color-primary)" opacity="0.2"/>
+            <circle cx="135" cy="80" r="4" fill="var(--color-primary)" opacity="0.3"/>
+            <path d="M60 35 L90 53" stroke="var(--color-primary)" stroke-width="0.8" opacity="0.2"/>
+            <path d="M140 40 L110 53" stroke="var(--color-primary)" stroke-width="0.8" opacity="0.2"/>
+            <path d="M70 85 L92 67" stroke="var(--color-primary)" stroke-width="0.8" opacity="0.2"/>
+            <path d="M135 80 L108 67" stroke="var(--color-primary)" stroke-width="0.8" opacity="0.2"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     5. CÓMO FUNCIONA
+     ============================================ -->
+<section class="section" id="como-funciona">
+  <div class="container">
+    <div class="fade-in">
+      <p class="section__label">Cómo Funciona</p>
+      <h2 class="section__title">De pregunta a respuesta en segundos</h2>
+      <p class="section__desc">Un proceso de seis pasos que ocurre en tiempo real, combinando búsqueda web, modelos de lenguaje y verificación cruzada para generar respuestas fiables.</p>
+    </div>
+
+    <div class="howworks__steps">
+      <!-- Row 1: Steps 1-3 -->
+      <div class="steps-timeline fade-in">
+        <div class="step-card">
+          <div class="step-card__number">1</div>
+          <h3 class="step-card__title">Pregunta en lenguaje natural</h3>
+          <p class="step-card__desc">Formula tu pregunta como hablarías con un experto. No necesitas palabras clave ni operadores especiales.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-card__number">2</div>
+          <h3 class="step-card__title">Análisis de intención</h3>
+          <p class="step-card__desc">Perplexity interpreta tu pregunta, identifica el contexto y determina la mejor estrategia de búsqueda.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-card__number">3</div>
+          <h3 class="step-card__title">Búsqueda en tiempo real</h3>
+          <p class="step-card__desc">Múltiples búsquedas simultáneas en fuentes web actualizadas. Acceso a información que cambia cada minuto.</p>
+        </div>
+      </div>
+
+      <!-- Row 2: Steps 4-6 -->
+      <div class="steps-row-2 fade-in">
+        <div class="step-card">
+          <div class="step-card__number">4</div>
+          <h3 class="step-card__title">Síntesis por LLM</h3>
+          <p class="step-card__desc">Los modelos de lenguaje procesan y sintetizan toda la información encontrada, extrayendo lo más relevante.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-card__number">5</div>
+          <h3 class="step-card__title">Respuesta con citas</h3>
+          <p class="step-card__desc">Se genera una respuesta estructurada donde cada afirmación incluye citas verificables a las fuentes originales.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-card__number">6</div>
+          <h3 class="step-card__title">Seguimiento contextual</h3>
+          <p class="step-card__desc">Haz preguntas de seguimiento manteniendo el contexto. La conversación evoluciona de forma natural.</p>
+        </div>
+      </div>
+
+      <!-- Sub-agent architecture -->
+      <div class="subagent-section fade-in">
+        <h3 class="subagent-title">Arquitectura de Computer: Sub-agentes en paralelo</h3>
+        <p class="subagent-desc">Perplexity Computer va más allá de la búsqueda. Describes un objetivo → Computer lo descompone en subtareas → Sub-agentes especializados las ejecutan en paralelo → Resultados coordinados entregados.</p>
+
+        <div class="subagent-grid">
+          <div class="model-chip">
+            <div>
+              <strong>Claude Opus 4.6</strong>
+              <span class="model-chip__role">Razonamiento complejo</span>
             </div>
-        </section>
-
-        <section class="my-5 infographic-box shadow-sm">
-            <h2 class="text-center mb-4">Virtudes y Funcionamiento</h2>
-            <div class="row align-items-center">
-                <div class="col-lg-6">
-                    <ul class="list-group list-group-flush">
-                        <li class="list-group-item"><strong>Velocidad:</strong> Respuestas inmediatas sin navegar por miles de enlaces.</li>
-                        <li class="list-group-item"><strong>Modos de búsqueda:</strong> Académico, Escritura, Youtube, WolframAlpha.</li>
-                        <li class="list-group-item"><strong>Pro Search:</strong> Razonamiento avanzado para consultas profundas.</li>
-                        <li class="list-group-item"><strong>Gratuito y Pro:</strong> Accesible para todos con opciones premium.</li>
-                    </ul>
-                </div>
-                <div class="col-lg-6 text-center">
-                    <div class="p-4 bg-light rounded">
-                        <h5>Flujo de Trabajo</h5>
-                        <p>Pregunta &rarr; Análisis Web &rarr; Síntesis LLM &rarr; Respuesta Citada</p>
-                    </div>
-                </div>
+          </div>
+          <div class="model-chip">
+            <div>
+              <strong>Gemini</strong>
+              <span class="model-chip__role">Investigación profunda</span>
             </div>
-        </section>
-
-        <section class="my-5">
-            <h2 class="text-center mb-4">Casos de Uso Principales</h2>
-            <div class="row g-3">
-                <div class="col-md-6">
-                    <div class="p-3 border rounded bg-white">
-                        <h5>Investigación Académica</h5>
-                        <p>Encuentra papers y datos estadísticos con citas bibliográficas listas para usar.</p>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="p-3 border rounded bg-white">
-                        <h5>Desarrollo de Software</h5>
-                        <p>Solución de bugs y explicación de frameworks con documentación actualizada.</p>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="p-3 border rounded bg-white">
-                        <h5>Planificación de Viajes</h5>
-                        <p>Itinerarios detallados basados en blogs y noticias de última hora.</p>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="p-3 border rounded bg-white">
-                        <h5>Compras Inteligentes</h5>
-                        <p>Comparativas de productos reales basadas en reviews de usuarios y expertos.</p>
-                    </div>
-                </div>
+          </div>
+          <div class="model-chip">
+            <div>
+              <strong>ChatGPT 5.2</strong>
+              <span class="model-chip__role">Contexto largo</span>
             </div>
-        </section>
-    </main>
+          </div>
+          <div class="model-chip">
+            <div>
+              <strong>Grok</strong>
+              <span class="model-chip__role">Velocidad</span>
+            </div>
+          </div>
+          <div class="model-chip">
+            <div>
+              <strong>Nano Banana</strong>
+              <span class="model-chip__role">Generación de imágenes</span>
+            </div>
+          </div>
+          <div class="model-chip">
+            <div>
+              <strong>Veo 3.1</strong>
+              <span class="model-chip__role">Generación de video</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-    <footer class="bg-dark text-white text-center py-4">
-        <p>Creado para el repositorio perplexity-test &copy; 2026</p>
-    </footer>
+
+<!-- ============================================
+     6. CASOS DE USO
+     ============================================ -->
+<section class="usecases section" id="casos-de-uso">
+  <div class="container">
+    <div class="fade-in">
+      <p class="section__label">Casos de Uso</p>
+      <h2 class="section__title">Para cualquier profesional, cualquier tarea</h2>
+      <p class="section__desc">Desde la academia hasta el trading, Perplexity se adapta a tu flujo de trabajo con respuestas precisas y accionables.</p>
+    </div>
+
+    <div class="usecases__grid fade-in">
+      <div class="usecase-card">
+        <svg class="usecase-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+        <h3 class="usecase-card__title">Investigación Académica</h3>
+        <p class="usecase-card__desc">Papers, datos estadísticos y citas bibliográficas. Acceso directo a fuentes académicas con resúmenes claros.</p>
+      </div>
+
+      <div class="usecase-card">
+        <svg class="usecase-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <h3 class="usecase-card__title">Desarrollo de Software</h3>
+        <p class="usecase-card__desc">Debugging, documentación actualizada, explicación de frameworks y best practices. Código real, no genérico.</p>
+      </div>
+
+      <div class="usecase-card">
+        <svg class="usecase-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+        <h3 class="usecase-card__title">Análisis Competitivo</h3>
+        <p class="usecase-card__desc">Investigación de mercado, comparativas detalladas e informes automatizados con datos actualizados.</p>
+      </div>
+
+      <div class="usecase-card">
+        <svg class="usecase-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+        <h3 class="usecase-card__title">Planificación de Viajes</h3>
+        <p class="usecase-card__desc">Itinerarios basados en información actualizada, precios reales y recomendaciones locales verificadas.</p>
+      </div>
+
+      <div class="usecase-card">
+        <svg class="usecase-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+        <h3 class="usecase-card__title">Productividad Empresarial</h3>
+        <p class="usecase-card__desc">Con Computer: emails, documentos, presentaciones y análisis de datos automatizados. Tu equipo de IA personal.</p>
+      </div>
+
+      <div class="usecase-card">
+        <svg class="usecase-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <h3 class="usecase-card__title">Compras Inteligentes</h3>
+        <p class="usecase-card__desc">Snap to Shop, comparativas de productos y Buy with Pro. Encuentra el mejor precio con análisis real de mercado.</p>
+      </div>
+
+      <div class="usecase-card">
+        <svg class="usecase-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 12 3 12 0v-5"/></svg>
+        <h3 class="usecase-card__title">Educación</h3>
+        <p class="usecase-card__desc">Explicaciones adaptadas a tu nivel, investigación guiada y acceso directo a papers académicos.</p>
+      </div>
+
+      <div class="usecase-card">
+        <svg class="usecase-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        <h3 class="usecase-card__title">Finanzas</h3>
+        <p class="usecase-card__desc">Seguimiento de mercados, análisis de inversiones y datos financieros en tiempo real con fuentes verificadas.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     7. PLANES Y PRECIOS
+     ============================================ -->
+<section class="section" id="planes">
+  <div class="container">
+    <div class="fade-in">
+      <p class="section__label">Planes y Precios</p>
+      <h2 class="section__title">Elige tu nivel de acceso</h2>
+      <p class="section__desc">Desde uso gratuito hasta potencia empresarial. Cada plan desbloquea más capacidad de búsqueda, investigación y automatización.</p>
+    </div>
+
+    <div class="pricing__grid fade-in">
+      <!-- Gratis -->
+      <div class="pricing-card">
+        <h3 class="pricing-card__name">Gratis</h3>
+        <div class="pricing-card__price">$0<span>/mes</span></div>
+        <ul class="pricing-card__features" role="list">
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Búsquedas básicas ilimitadas</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 5 búsquedas Pro/día</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Deep Research limitado</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Modelos básicos</li>
+          <li><svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg> Sin generación de imágenes</li>
+          <li><svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg> Sin generación de video</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Subida de archivos limitada</li>
+          <li><svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg> Sin Labs</li>
+          <li><svg class="x-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg> Sin Computer/Comet</li>
+        </ul>
+      </div>
+
+      <!-- Pro -->
+      <div class="pricing-card pricing-card--featured">
+        <span class="pricing-card__badge">Más Popular</span>
+        <h3 class="pricing-card__name">Pro</h3>
+        <div class="pricing-card__price">$20<span>/mes</span></div>
+        <ul class="pricing-card__features" role="list">
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Búsquedas Pro ilimitadas</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Deep Research ampliado</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> GPT-5, Claude Sonnet 4.6</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Generación de imágenes</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 3 videos/mes</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Subida ilimitada de archivos</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 50 Labs/mes</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Computer/Comet limitado</li>
+        </ul>
+      </div>
+
+      <!-- Max -->
+      <div class="pricing-card">
+        <h3 class="pricing-card__name">Max</h3>
+        <div class="pricing-card__price">$50<span>/mes</span></div>
+        <ul class="pricing-card__features" role="list">
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Todo lo de Pro</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Deep Research ilimitado</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> o3-pro, Claude Opus 4</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 15 videos alta calidad/mes</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Labs ilimitado</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Computer/Comet total</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Acceso prioritario</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Soporte prioritario</li>
+        </ul>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="pricing-card">
+        <h3 class="pricing-card__name">Enterprise Pro</h3>
+        <div class="pricing-card__price">$40<span>/usuario/mes</span></div>
+        <ul class="pricing-card__features" role="list">
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Todo lo de Pro</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 500 Deep Research/día</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Modelos personalizados</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 5 videos/mes</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 50 Labs/mes</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> 15.000+ archivos</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Computer/Comet total</li>
+          <li><svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg> Soporte dedicado</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     8. INTERFAZ
+     ============================================ -->
+<section class="interface section" id="interfaz">
+  <div class="container">
+    <div class="fade-in">
+      <p class="section__label">Interfaz</p>
+      <h2 class="section__title">Diseñadas para pensar, no para buscar</h2>
+      <p class="section__desc">Interfaces limpias y funcionales que ponen la información en primer plano. Sin distracciones, sin ruido.</p>
+    </div>
+
+    <div class="interface__grid fade-in">
+      <!-- Main search interface mockup -->
+      <div>
+        <div class="interface-mockup">
+          <div class="mockup-titlebar">
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-url">perplexity.ai</span>
+          </div>
+          <div class="mockup-body">
+            <div class="mockup-search">
+              <svg class="mockup-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              <span class="mockup-search-text">¿Cuáles son las ventajas de la energía solar en España?</span>
+            </div>
+            <div class="mockup-result">
+              <p class="mockup-result__title">Ventajas de la Energía Solar en España</p>
+              <p class="mockup-result__text">España es uno de los países europeos con mayor irradiación solar, con una media de 2.500 horas de sol al año <span class="mockup-citation">1</span>. Esto convierte la energía solar en una de las fuentes renovables más eficientes del país.</p>
+            </div>
+            <div class="mockup-result">
+              <p class="mockup-result__text">El coste de la instalación fotovoltaica ha bajado un 89% en la última década <span class="mockup-citation">2</span>, haciendo que el retorno de inversión sea cada vez más atractivo para hogares y empresas.</p>
+            </div>
+            <div class="mockup-result">
+              <p class="mockup-result__text">El autoconsumo solar permite ahorros de hasta un 70% en la factura eléctrica <span class="mockup-citation">3</span>, con la posibilidad de vender excedentes a la red.</p>
+            </div>
+          </div>
+        </div>
+        <p class="interface-label">Perplexity Search — Respuestas con citas</p>
+      </div>
+
+      <!-- Side stack: Spaces + Computer -->
+      <div style="display: flex; flex-direction: column; gap: var(--space-6);">
+        <!-- Spaces mockup -->
+        <div class="interface-mockup">
+          <div class="mockup-titlebar">
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-url">Spaces</span>
+          </div>
+          <div class="mockup-body" style="padding: var(--space-4); min-height: auto;">
+            <div style="display: flex; flex-direction: column; gap: var(--space-3);">
+              <div style="display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2); border-radius: var(--radius-md); background: var(--color-primary-subtle);">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-primary)" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                <div>
+                  <div style="font-size: var(--text-xs); font-weight: 600; color: var(--color-text);">Investigación de Mercado</div>
+                  <div style="font-size: 11px; color: var(--color-text-muted);">12 hilos · 3 colaboradores</div>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2); border-radius: var(--radius-md);">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-text-muted)" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                <div>
+                  <div style="font-size: var(--text-xs); font-weight: 600; color: var(--color-text);">Tesis Doctoral</div>
+                  <div style="font-size: 11px; color: var(--color-text-muted);">28 hilos · Personal</div>
+                </div>
+              </div>
+              <div style="display: flex; align-items: center; gap: var(--space-3); padding: var(--space-2); border-radius: var(--radius-md);">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--color-text-muted)" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                <div>
+                  <div style="font-size: var(--text-xs); font-weight: 600; color: var(--color-text);">Viaje a Japón</div>
+                  <div style="font-size: 11px; color: var(--color-text-muted);">5 hilos · 2 colaboradores</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="interface-label">Spaces — Colecciones organizadas</p>
+
+        <!-- Computer agent mockup -->
+        <div class="interface-mockup">
+          <div class="mockup-titlebar">
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-dot"></span>
+            <span class="mockup-url">Computer</span>
+          </div>
+          <div class="mockup-body" style="padding: var(--space-4); min-height: auto;">
+            <div style="font-size: var(--text-xs); color: var(--color-text-faint); margin-bottom: var(--space-2);">Tarea activa</div>
+            <div style="font-size: var(--text-sm); font-weight: 600; color: var(--color-text); margin-bottom: var(--space-3);">Genera un informe de análisis competitivo del sector fintech en España</div>
+            <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+              <div style="display: flex; align-items: center; gap: var(--space-2); font-size: 11px;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-success);"></div>
+                <span style="color: var(--color-text-muted);">Investigación de mercado completada</span>
+              </div>
+              <div style="display: flex; align-items: center; gap: var(--space-2); font-size: 11px;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-success);"></div>
+                <span style="color: var(--color-text-muted);">Análisis de competidores (8/8)</span>
+              </div>
+              <div style="display: flex; align-items: center; gap: var(--space-2); font-size: 11px;">
+                <div style="width: 8px; height: 8px; border-radius: 50%; background: var(--color-primary); animation: pulse-ring 1.5s ease-in-out infinite;"></div>
+                <span style="color: var(--color-text);">Generando informe final...</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="interface-label">Computer — Agente autónomo</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================
+     9. FOOTER
+     ============================================ -->
+<footer class="footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <div class="footer__brand-name">Perplexity AI Explorer</div>
+      <p class="footer__brand-desc">Una guía completa sobre el motor de respuestas que está transformando cómo accedemos al conocimiento.</p>
+    </div>
+
+    <div>
+      <h4 class="footer__col-title">Secciones</h4>
+      <ul class="footer__links" role="list">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#que-es">Qué es</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#caracteristicas">Características</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer__col-title">Más</h4>
+      <ul class="footer__links" role="list">
+        <li><a href="#como-funciona">Cómo Funciona</a></li>
+        <li><a href="#casos-de-uso">Casos de Uso</a></li>
+        <li><a href="#planes">Planes</a></li>
+        <li><a href="#interfaz">Interfaz</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h4 class="footer__col-title">Enlaces</h4>
+      <ul class="footer__links" role="list">
+        <li><a href="https://www.perplexity.ai" target="_blank" rel="noopener noreferrer">Perplexity.ai</a></li>
+        <li><a href="https://docs.perplexity.ai" target="_blank" rel="noopener noreferrer">API Docs</a></li>
+        <li><a href="https://twitter.com/peraborin" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+        <li><a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">Computer</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer__bottom">
+    <p>&copy; 2026 Perplexity AI Explorer. Sitio informativo independiente.</p>
+    <a href="https://www.perplexity.ai/computer" target="_blank" rel="noopener noreferrer">
+      Created with Perplexity Computer
+    </a>
+  </div>
+</footer>
+
+
+<!-- ============================================
+     SCRIPTS
+     ============================================ -->
+<script>
+// Dark/Light mode toggle
+(function(){
+  const t = document.querySelector('[data-theme-toggle]');
+  const r = document.documentElement;
+  let d = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light';
+  r.setAttribute('data-theme', d);
+  updateIcon();
+
+  t && t.addEventListener('click', () => {
+    d = d === 'dark' ? 'light' : 'dark';
+    r.setAttribute('data-theme', d);
+    t.setAttribute('aria-label', 'Cambiar a modo ' + (d === 'dark' ? 'claro' : 'oscuro'));
+    updateIcon();
+  });
+
+  function updateIcon() {
+    if (!t) return;
+    t.innerHTML = d === 'dark'
+      ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>'
+      : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>';
+  }
+})();
+
+// Hamburger menu
+(function(){
+  const btn = document.getElementById('hamburger');
+  const menu = document.getElementById('mobile-nav');
+  const links = menu.querySelectorAll('a');
+
+  btn.addEventListener('click', () => {
+    const isOpen = menu.classList.toggle('active');
+    btn.classList.toggle('active');
+    btn.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+
+  links.forEach(link => {
+    link.addEventListener('click', () => {
+      menu.classList.remove('active');
+      btn.classList.remove('active');
+      btn.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    });
+  });
+})();
+
+// Scroll-aware nav
+(function(){
+  const nav = document.getElementById('nav');
+  let lastScroll = 0;
+  window.addEventListener('scroll', () => {
+    const y = window.scrollY;
+    if (y > 60) {
+      nav.classList.add('nav--scrolled');
+    } else {
+      nav.classList.remove('nav--scrolled');
+    }
+    lastScroll = y;
+  }, { passive: true });
+})();
+</script>
+
 </body>
 </html>
